@@ -1,0 +1,27 @@
+# Unreal Engine Build & Transient Outputs
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Platforms & Architectures
+Architectures/
+Platforms/
+
+# IDE Project Files & Workspaces
+.vs/
+.idea/
+.vscode/
+*.sln
+*.code-workspace
+*.vsconfig
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# OS Files
+.DS_Store
+Thumbs.db
